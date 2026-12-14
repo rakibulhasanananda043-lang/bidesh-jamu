@@ -1,0 +1,9 @@
+dist/
+node_modules/
+.vercel/
+.env*
+.DS_Store
+.vercel
+scripts/private_patterns.txt
+prototype/
+.claude/

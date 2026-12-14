@@ -1,0 +1,8 @@
+/*
+!/web
+!/data
+!/scripts
+/scripts/*
+!/scripts/build.mjs
+!/package.json
+!/vercel.json

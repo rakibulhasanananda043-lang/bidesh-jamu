@@ -1,0 +1,5 @@
+# Copy to private_patterns.txt and list, one regular expression per line, anything that
+# identifies the researcher: name, exact scores, class rank. Matching clauses are removed
+# from the public data by build_data.py. private_patterns.txt is git-ignored.
+\bYour Name\b
+\b1234\b

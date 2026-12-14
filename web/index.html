@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bidesh Jamu · Study abroad from Bangladesh without an agent</title>
+<meta name="description" content="A free, open-source guide for Bangladeshi students: a step-by-step path, 252 universities, 670 scholarships and 362 programmes in 10 countries, with live deadlines.">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16130f" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Bidesh Jamu">
+<meta property="og:description" content="Study abroad from Bangladesh without paying an agent. Free and open source.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="bj-data" content="/data.json">
+<meta name="bj-more" content="/more.json">
+<link rel="preload" href="/data.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="/app.css">
+
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <a class="logo" id="logo" href="#path">Bidesh Jamu</a>
+    <a class="nav" href="#path" data-v="path"></a>
+    <a class="nav" href="#explore" data-v="explore"></a>
+    <a class="nav" href="#deadlines" data-v="deadlines"></a>
+    <a class="nav" href="#saved" data-v="saved"></a>
+    <div class="small"><button id="snd"></button><button id="reset"></button></div>
+  </aside>
+  <main id="view"><p style="padding:40px" class="t2">Loading</p></main>
+  <aside class="rail" id="rail"></aside>
+</div>
+<nav class="tabs">
+  <a href="#path" data-v="path"></a><a href="#explore" data-v="explore"></a><a href="#deadlines" data-v="deadlines"></a><a href="#saved" data-v="saved"></a>
+</nav>
+<div class="modal" id="modal" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" role="status"></div>
+<!-- unslop by @heydamir, CC BY 4.0 -->
+<script src="/app.js" defer></script>
+</body>
+</html>
