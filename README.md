@@ -2,6 +2,8 @@
 
 A free, open-source study-abroad guide for Bangladeshi students: a step-by-step path of short lessons, plus 252 universities, 670 scholarships and 362 programmes across 10 countries and regions, with live deadlines.
 
+Live site: https://bidesh-jamu.vercel.app. Every push to `main` deploys automatically on Vercel.
+
 ## How it fits together
 
 ```
